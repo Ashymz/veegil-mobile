@@ -20,8 +20,9 @@ README
 
 BUILD
 -----
-[ ] flutter build apk --release
-[ ] APK in the repo, or a download link in the README
+[x] flutter build apk --release
+[x] Download link in README
+    https://drive.google.com/uc?export=download&id=1iYiOHbeE2XIr7RIeswVnQ2SfrJCdoNEp
 
 SMOKE TEST
 ----------

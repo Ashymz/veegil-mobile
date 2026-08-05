@@ -32,13 +32,19 @@ Optional test account:
 | Phone | `08100177435` |
 | Password | `password` |
 
-## Release APK
+## Download APK
+
+Release build: [Download app-release.apk](https://drive.google.com/uc?export=download&id=1iYiOHbeE2XIr7RIeswVnQ2SfrJCdoNEp)
+
+If the direct link asks for a confirmation, use this Drive page instead: [app-release.apk on Google Drive](https://drive.google.com/file/d/1iYiOHbeE2XIr7RIeswVnQ2SfrJCdoNEp/view?usp=sharing)
+
+## Build APK locally
 
 ```bash
 flutter build apk --release
 ```
 
-Put the APK in the repo or link it from the README before you submit on GitLab.
+Output: `build/app/outputs/flutter-apk/app-release.apk`
 
 ## Layout
 

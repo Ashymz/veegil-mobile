@@ -4,19 +4,20 @@ VEEGIL ASSESSMENT — SUBMISSION CHECKLIST
 Candidate: ASHIMOLOWO KAROHUNWI
 App: Veegil (Flutter)
 API: https://bankapi.veegil.com/api/v1
+GitLab: https://gitlab.com/karohunwiashimolowo/veegil-mobile
 
 GITLAB
 ------
-[ ] Private GitLab repo created
-[ ] Maintainer added: hr@veegil.com
-[ ] Maintainer added: fatai.sunmonu@veegil.com
-[ ] Source, README, and this checklist pushed
+[x] Private GitLab repo created
+[x] Maintainer added: hr@veegil.com
+[x] Maintainer added: fatai.sunmonu@veegil.com
+[x] Source, README, and this checklist pushed
 
 README
 ------
-[ ] Full name: ASHIMOLOWO KAROHUNWI
-[ ] Short description of the app
-[ ] How to run (flutter pub get / flutter run)
+[x] Full name: ASHIMOLOWO KAROHUNWI
+[x] Short description of the app
+[x] How to run (flutter pub get / flutter run)
 
 BUILD
 -----

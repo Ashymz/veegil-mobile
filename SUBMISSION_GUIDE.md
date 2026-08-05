@@ -11,8 +11,9 @@ Repo for the Veegil Technologies Mobile Developer assessment.
 
 1. Confirm the README has your full name, a short description, and run steps.
 2. Release APK download is linked from the README (Google Drive).
-3. On GitLab, create a private repo and add maintainers `hr@veegil.com` and `fatai.sunmonu@veegil.com`.
-4. Push the project and walk through `docs/submission_test_content.txt`.
+3. Private GitLab: https://gitlab.com/karohunwiashimolowo/veegil-mobile
+4. Maintainers invited: `hr@veegil.com`, `fatai.sunmonu@veegil.com`
+5. Walk through the smoke-test items in `docs/submission_test_content.txt` before you notify the team.
 
 ## Test login
 

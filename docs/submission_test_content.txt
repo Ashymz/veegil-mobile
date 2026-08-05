@@ -1,0 +1,40 @@
+VEEGIL ASSESSMENT — SUBMISSION CHECKLIST
+========================================
+
+Candidate: ASHIMOLOWO KAROHUNWI
+App: Veegil (Flutter)
+API: https://bankapi.veegil.com/api/v1
+
+GITLAB
+------
+[ ] Private GitLab repo created
+[ ] Maintainer added: hr@veegil.com
+[ ] Maintainer added: fatai.sunmonu@veegil.com
+[ ] Source, README, and this checklist pushed
+
+README
+------
+[ ] Full name: ASHIMOLOWO KAROHUNWI
+[ ] Short description of the app
+[ ] How to run (flutter pub get / flutter run)
+
+BUILD
+-----
+[ ] flutter build apk --release
+[ ] APK in the repo, or a download link in the README
+
+SMOKE TEST
+----------
+Optional account — phone 08100177435 / password password
+
+[ ] Signup / login (phone = account number)
+[ ] Deposit
+[ ] Transfer to another user
+[ ] Deposit / withdrawal charts
+[ ] Transaction history
+[ ] Theme choice persists (System / Light / Dark)
+
+LOCAL RUN
+---------
+flutter pub get
+flutter run
